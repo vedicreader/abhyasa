@@ -2,6 +2,11 @@
 
 <!-- do not remove -->
 
+## 0.0.36
+
+- The passage judge of a walk gets only the ideas that have candidate passages, each with its idea number. Its reply maps each idea number to a candidate number or null. An idea with no candidates, or with no valid choice in the reply, keeps its word-based passage. Before, one reply of the wrong length made every idea of the walk use word-based passages. An 11-idea walk on Vedic astrology kept 1 sourced passage this way.
+- The default `walk.read` prompt asks for the new reply. A list in the order of the ideas sent still counts. If you edited this prompt in Settings, reset it to the default.
+
 ## 0.0.35
 
 - The builder and the other agents that abhyasa makes no longer get the notes of your Ramabana beat. Before, a note such as "abhyasa-index: no callback registered" reached the builder, and it reported that note as the cause of a failed make. abhyasa needs `ramabana>=0.2.121`, which adds `Agent(beat=False)`.
