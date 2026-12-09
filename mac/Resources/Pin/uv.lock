@@ -10,7 +10,7 @@ supported-markers = [
 
 [[package]]
 name = "abhyasa"
-version = "0.0.35"
+version = "0.0.36"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "fastcore" },
@@ -28,9 +28,9 @@ dependencies = [
     { name = "vidyut" },
     { name = "vishalakshi" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5d/e6/03d66355cc999468346ada666b1171b9e7ca830a4f7f8e852092b4d20e0e/abhyasa-0.0.35.tar.gz", hash = "sha256:4878d8812c06e86be736f6561365a3d71cd4cfeeef9b2934811d6c39ab135021", size = 1677864, upload-time = "2026-11-27T04:34:48.363Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/4e/78/4fe82f0a1bcbe8d3da99e5fac57d1189dc9bc0f69b047ba798ae312cbdfb/abhyasa-0.0.36.tar.gz", hash = "sha256:1e2219f642bea471af533b3b523e64d4a702df317f781bc5c486fdce99980abe", size = 1678252, upload-time = "2026-12-09T23:46:33.287Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5a/30/f5caa6f5942a2fedc9cedb1ce3e32737c8d8d6f2b713b45e65cd45e65c4b/abhyasa-0.0.35-py3-none-any.whl", hash = "sha256:f5c640ad74555f4a26a7a9643eea2fb58877e4a25e2a8dc6fc68894693d4e778", size = 1746782, upload-time = "2026-11-27T04:34:46.626Z" },
+    { url = "https://files.pythonhosted.org/packages/07/ee/e888b8e9947c790a0b5762cde12b8174dd2b7c3f3e0453a95b0dc24a5f09/abhyasa-0.0.36-py3-none-any.whl", hash = "sha256:cdc4e777eb0996feacd635241e00b6c81f3df1e0b4c522a80639d689c23dba0d", size = 1747085, upload-time = "2026-12-09T23:46:31.454Z" },
 ]
 
 [package.optional-dependencies]
@@ -54,7 +54,7 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "abhyasa", extras = ["whisper", "tick", "models", "voice"], specifier = "==0.0.35" }]
+requires-dist = [{ name = "abhyasa", extras = ["whisper", "tick", "models", "voice"], specifier = "==0.0.36" }]
 
 [[package]]
 name = "adhara"
