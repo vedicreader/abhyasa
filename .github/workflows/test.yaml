@@ -5,5 +5,5 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: answerdotai/workflows/nbdev3-ci@master
+      - uses: AnswerDotAI/workflows/ship-ci@master
       - run: pip install pytest && pytest -q
